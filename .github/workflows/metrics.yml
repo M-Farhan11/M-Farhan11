@@ -15,7 +15,10 @@ jobs:
     steps:
       - uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
+          # Use a PAT (secret METRICS_TOKEN, scopes: read:user, repo) for private-repo stats;
+          # falls back to the built-in token so the dashboard still renders without it.
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: M-Farhan11
           template: classic
           filename: github-metrics.svg

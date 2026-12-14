@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:2563eb&text=Muhammad%20Farhan%20Bhatti&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full-Stack%20%26%20Blockchain%20Developer&descAlignY=60&descSize=18" alt="header" width="100%"/>
+<img src="./assets/header.svg" alt="Muhammad Farhan Bhatti — Full-Stack &amp; Blockchain Developer" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=640&lines=Founder+%40+Finanspiro+%E2%80%94+live+SaaS+in+production;185k+lines+%C2%B7+67+tables+%C2%B7+2%2C800%2B+tests+%E2%80%94+built+solo;FastAPI+%C2%B7+Next.js+%C2%B7+PostgreSQL+%C2%B7+Solana+%C2%B7+EVM;Open+to+remote+roles+with+international+teams)](https://finanspiro.com)
 
@@ -15,9 +15,32 @@
 
 ## 👋 About
 
-Software Engineering student (5th semester, COMSATS University Islamabad) and **solo full-stack developer who ships production software, not portfolio demos.**
-
-I designed, built and operate **Finanspiro** alone, from database schema to servers. I also build blockchain tooling on EVM L2s and Solana/Anchor, and I work with an AI-assisted workflow (scoped prompt files, Claude Code, a maintained project-state reference) to move fast without losing architectural control.
+```json
+{
+  "name": "Muhammad Farhan Bhatti",
+  "role": "Full-Stack & Blockchain Developer",
+  "location": "Islamabad, Pakistan",
+  "education": {
+    "degree": "BS Software Engineering",
+    "university": "COMSATS University Islamabad",
+    "semester": 5
+  },
+  "currently": {
+    "founder_of": "Finanspiro",
+    "building": ["Finanspiro (live SaaS)", "Sentry Launch Bot", "Solana dapps"],
+    "learning": ["Solana", "Anchor"]
+  },
+  "approach": "Solo developer who ships production software, not portfolio demos",
+  "owns_end_to_end": ["database schema", "backend", "frontend", "servers", "CI/CD"],
+  "blockchain": ["EVM L2s", "Solana / Anchor"],
+  "workflow": {
+    "ai_assisted": true,
+    "tools": ["Claude Code", "scoped prompt files", "maintained project-state reference"],
+    "goal": "Move fast without losing architectural control"
+  },
+  "open_to": "Remote roles with international teams"
+}
+```
 
 ---
 
@@ -90,6 +113,6 @@ I designed, built and operate **Finanspiro** alone, from database schema to serv
 
 **Currently:** shipping Finanspiro features · maintaining Sentry Launch Bot · learning Solana/Anchor
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2563eb,100:0f172a&section=footer" width="100%" alt="footer"/>
+<img src="./assets/footer.svg" width="100%" alt="footer"/>
 
 </div>
