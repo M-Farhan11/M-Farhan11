@@ -13,6 +13,15 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
+      - name: Check METRICS_TOKEN secret
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [ -z "$METRICS_TOKEN" ]; then
+            echo "::warning::METRICS_TOKEN secret is not set (Actions secrets, not variables). Falling back to GITHUB_TOKEN: private repos and contributions are excluded."
+          else
+            echo "METRICS_TOKEN secret found."
+          fi
       - uses: lowlighter/metrics@latest
         with:
           # Use a PAT (secret METRICS_TOKEN, scopes: read:user, repo) for private-repo stats;
