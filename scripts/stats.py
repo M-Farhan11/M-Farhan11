@@ -200,7 +200,7 @@ def card_stats(s: dict) -> str:
         ("Pull requests", s["prs"]),
         ("Issues", s["issues"]),
         ("Repositories", s["repos"]),
-        ("Contributed to", s["contributed_to"]),
+        ("Contributed to other repos", s["contributed_to"]),
     ]
     w, top, step = 420, 66, 26
     out = []
@@ -319,7 +319,7 @@ def card_calendar(s: dict) -> str:
 
     h = by + cell + 22
     return frame(w, h, "Contributions", "\n".join(out),
-                 f"Contribution calendar: current streak {cur} days, longest streak {longest} days")
+                 f"Contribution calendar: current streak {stats[0][1]}, longest streak {stats[1][1]}")
 
 
 def main() -> None:
