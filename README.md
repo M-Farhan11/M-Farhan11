@@ -102,8 +102,10 @@
 
 <div align="center">
 
-<!-- Generated daily by .github/workflows/metrics.yml (includes private repo activity) -->
-<img src="./github-metrics.svg" alt="GitHub metrics" width="100%"/>
+<!-- Cards rendered every 6 hours by .github/workflows/metrics.yml (scripts/stats.py), private repos included -->
+<img src="./assets/stats/stats.svg" alt="GitHub activity" width="49%"/>
+<img src="./assets/stats/languages.svg" alt="Most used languages" width="49%"/>
+<img src="./assets/stats/calendar.svg" alt="Contribution calendar and streaks" width="99%"/>
 
 </div>
 
