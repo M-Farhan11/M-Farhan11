@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="224" viewBox="0 0 420 224" role="img" aria-label="GitHub activity: 438 commits, 547 contributions in the last 12 months">
+<title>GitHub activity: 438 commits, 547 contributions in the last 12 months</title>
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #f1f5f9; }
+  .title { font-size: 15px; font-weight: 600; }
+  .label { font-size: 13px; fill: #94a3b8; }
+  .num { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .small { font-size: 11px; fill: #94a3b8; }
+</style>
+<rect x="0.5" y="0.5" width="419" height="223" rx="10" fill="#0f172a" stroke="#1e293b"/>
+<text x="24" y="36" class="title">GitHub activity</text>
+<text x="24" y="66" class="label">Total commits</text>
+<text x="396" y="66" class="num" text-anchor="end">438</text>
+<line x1="24" x2="396" y1="75" y2="75" stroke="#1e293b"/>
+<text x="24" y="92" class="label">Contributions, last 12 months</text>
+<text x="396" y="92" class="num" text-anchor="end">547</text>
+<line x1="24" x2="396" y1="101" y2="101" stroke="#1e293b"/>
+<text x="24" y="118" class="label">Pull requests</text>
+<text x="396" y="118" class="num" text-anchor="end">103</text>
+<line x1="24" x2="396" y1="127" y2="127" stroke="#1e293b"/>
+<text x="24" y="144" class="label">Issues</text>
+<text x="396" y="144" class="num" text-anchor="end">0</text>
+<line x1="24" x2="396" y1="153" y2="153" stroke="#1e293b"/>
+<text x="24" y="170" class="label">Repositories</text>
+<text x="396" y="170" class="num" text-anchor="end">18</text>
+<line x1="24" x2="396" y1="179" y2="179" stroke="#1e293b"/>
+<text x="24" y="196" class="label">Contributed to</text>
+<text x="396" y="196" class="num" text-anchor="end">2</text>
+</svg>
