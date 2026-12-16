@@ -11,20 +11,20 @@
 <text x="24" y="36" class="title">Languages</text>
 <clipPath id="bar"><rect x="24" y="54" width="372" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="54" width="188.35" height="8" fill="#3572A5"/>
-<rect x="211.85" y="54" width="97.60" height="8" fill="#3178c6"/>
-<rect x="308.95" y="54" width="55.23" height="8" fill="#e34c26"/>
-<rect x="363.68" y="54" width="16.52" height="8" fill="#00B4AB"/>
-<rect x="379.70" y="54" width="7.58" height="8" fill="#f1e05a"/>
-<rect x="386.78" y="54" width="3.85" height="8" fill="#663399"/>
-<rect x="390.14" y="54" width="6.36" height="8" fill="#475569"/>
+<rect x="24.00" y="54" width="187.78" height="8" fill="#3572A5"/>
+<rect x="211.28" y="54" width="97.20" height="8" fill="#3178c6"/>
+<rect x="307.98" y="54" width="55.01" height="8" fill="#e34c26"/>
+<rect x="362.49" y="54" width="16.46" height="8" fill="#00B4AB"/>
+<rect x="378.45" y="54" width="7.56" height="8" fill="#f1e05a"/>
+<rect x="385.51" y="54" width="3.84" height="8" fill="#663399"/>
+<rect x="388.85" y="54" width="7.65" height="8" fill="#475569"/>
 </g>
 <circle cx="29.0" cy="88" r="5" fill="#3572A5"/>
 <text x="42.0" y="92" class="label" style="fill:#f1f5f9">Python</text>
-<text x="194.0" y="92" class="num" text-anchor="end" style="fill:#94a3b8;font-weight:400">50.5%</text>
+<text x="194.0" y="92" class="num" text-anchor="end" style="fill:#94a3b8;font-weight:400">50.3%</text>
 <circle cx="215.0" cy="88" r="5" fill="#3178c6"/>
 <text x="228.0" y="92" class="label" style="fill:#f1f5f9">TypeScript</text>
-<text x="380.0" y="92" class="num" text-anchor="end" style="fill:#94a3b8;font-weight:400">26.1%</text>
+<text x="380.0" y="92" class="num" text-anchor="end" style="fill:#94a3b8;font-weight:400">26.0%</text>
 <circle cx="29.0" cy="114" r="5" fill="#e34c26"/>
 <text x="42.0" y="118" class="label" style="fill:#f1f5f9">HTML</text>
 <text x="194.0" y="118" class="num" text-anchor="end" style="fill:#94a3b8;font-weight:400">14.7%</text>
@@ -39,5 +39,5 @@
 <text x="380.0" y="144" class="num" text-anchor="end" style="fill:#94a3b8;font-weight:400">0.9%</text>
 <circle cx="29.0" cy="166" r="5" fill="#475569"/>
 <text x="42.0" y="170" class="label" style="fill:#f1f5f9">Other</text>
-<text x="194.0" y="170" class="num" text-anchor="end" style="fill:#94a3b8;font-weight:400">1.6%</text>
+<text x="194.0" y="170" class="num" text-anchor="end" style="fill:#94a3b8;font-weight:400">1.9%</text>
 </svg>
